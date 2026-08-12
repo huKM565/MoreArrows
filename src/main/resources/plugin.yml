@@ -1,0 +1,8 @@
+name: MoreArrows
+version: '${version}'
+
+main: ru.hukm.moreArrows.Main
+api-version: '1.21.4'
+load: POSTWORLD
+depend:
+  - EffectiveSpigot
